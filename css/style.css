@@ -440,41 +440,24 @@ h3 { font-family: var(--font-display); font-size: 17px; font-weight: 600; color:
 
 .btn-sm { min-height: 36px; padding: 6px 18px; font-size: 12.5px; }
 
-/* True Sculpted Liquid Glass Panels */
+/* Solid Matte Workshop Panels (Liquid Glass reserved for Sidebar & 360° Overlays) */
 .panel, .card {
   position: relative;
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--rim);
-  border-top-color: var(--rim-bright);
-  border-left-color: rgba(255, 252, 245, 0.34);
-  border-radius: 22px;
+  background: #281d16;
+  border: 1.5px solid #4e392c;
+  border-radius: 18px;
   padding: 20px;
-  box-shadow: var(--glass-shadow);
-  overflow: hidden;
-  transition: border-color 0.2s ease, transform 0.22s var(--ease), box-shadow 0.22s ease;
-}
-
-.panel::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 10%;
-  right: 10%;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.72), transparent);
-  pointer-events: none;
+  box-shadow: 0 10px 24px rgba(8, 4, 2, 0.34);
+  transition: border-color 0.2s ease, transform 0.22s var(--ease);
 }
 
 .panel-ribbon {
-  background: var(--glass-pearl);
+  background: #f3e3c7;
   color: var(--cream-ink);
   padding: 9px 18px;
   margin-bottom: 16px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.9), 0 6px 16px rgba(8, 4, 1, 0.25);
+  border: 1px solid #d9bf96;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -602,49 +585,34 @@ h3 { font-family: var(--font-display); font-size: 17px; font-weight: 600; color:
 .section-title-row { display: flex; align-items: center; gap: 9px; }
 .title-glyph { color: var(--amber-bright); flex-shrink: 0; }
 
-/* 5-Card Liquid Glass Category Strip */
+/* 5-Card Category Strip (Solid Matte Timber + Crisp Parchment Plate) */
 .cat-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 13px; }
 
 .cat-tile {
   position: relative;
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--rim);
-  border-top-color: var(--rim-bright);
-  border-left-color: rgba(255, 252, 245, 0.34);
-  border-radius: 20px;
+  background: #2b1f18;
+  border: 1.5px solid #543e30;
+  border-radius: 18px;
   padding: 6px;
   text-decoration: none;
   color: inherit;
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  box-shadow: var(--glass-shadow);
+  box-shadow: 0 8px 20px rgba(8, 4, 2, 0.34);
   transition: transform 0.24s var(--ease), box-shadow 0.24s var(--ease), border-color 0.2s ease;
 }
 
-.cat-tile::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -15%;
-  right: -15%;
-  height: 55%;
-  background: radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.26), transparent 70%);
-  pointer-events: none;
-}
-
 .cat-tile:hover {
-  transform: translateY(-6px);
-  border-color: rgba(255, 255, 255, 0.72);
-  box-shadow: var(--glass-shadow-hover);
+  transform: translateY(-5px);
+  border-color: var(--amber);
+  box-shadow: 0 14px 28px rgba(8, 4, 2, 0.45);
 }
 
 .cat-preview {
-  background: rgba(18, 11, 8, 0.38);
-  border: 1px solid rgba(255, 250, 242, 0.14);
-  border-radius: 14px 14px 8px 8px;
+  background: #1d140f;
+  border: 1px solid #3c2b21;
+  border-radius: 12px 12px 8px 8px;
   padding: 12px 8px;
   display: grid;
   place-items: center;
@@ -656,14 +624,13 @@ h3 { font-family: var(--font-display); font-size: 17px; font-weight: 600; color:
 .cat-tile:hover .cat-preview svg { transform: scale(1.09) translateY(-2px); }
 
 .cat-plate {
-  background: var(--glass-pearl);
+  background: #f3e3c7;
   color: var(--cream-ink);
   padding: 9px 8px;
   text-align: center;
   margin-top: 5px;
-  border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.78);
-  box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  border: 1px solid #d9bf96;
 }
 
 .cat-plate h3 { font-family: var(--font-display); font-size: 13.5px; font-weight: 600; color: var(--cream-ink); margin: 0; }
@@ -674,38 +641,24 @@ h3 { font-family: var(--font-display); font-size: 17px; font-weight: 600; color:
 
 .preset-card {
   position: relative;
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--rim);
-  border-top-color: var(--rim-bright);
-  border-radius: 18px;
+  background: #2b1f18;
+  border: 1.5px solid #543e30;
+  border-radius: 16px;
   padding: 6px;
   color: var(--cream);
   display: flex;
   flex-direction: column;
-  box-shadow: var(--glass-shadow);
+  box-shadow: 0 8px 18px rgba(8, 4, 2, 0.34);
   overflow: hidden;
   transition: transform 0.24s var(--ease), box-shadow 0.24s ease, border-color 0.2s ease;
 }
 
-.preset-card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 45%;
-  background: radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.22), transparent 72%);
-  pointer-events: none;
-}
-
-.preset-card:hover { transform: translateY(-5px); border-color: rgba(255, 255, 255, 0.68); box-shadow: var(--glass-shadow-hover); }
+.preset-card:hover { transform: translateY(-4px); border-color: var(--amber); box-shadow: 0 14px 26px rgba(8, 4, 2, 0.45); }
 
 .preset-art {
-  background: rgba(18, 11, 8, 0.45);
-  border: 1px solid rgba(255, 250, 242, 0.14);
-  border-radius: 13px;
+  background: #1d140f;
+  border: 1px solid #3c2b21;
+  border-radius: 11px;
   padding: 12px 6px;
   display: grid;
   place-items: center;
@@ -713,15 +666,15 @@ h3 { font-family: var(--font-display); font-size: 17px; font-weight: 600; color:
 }
 
 .preset-meta {
-  background: var(--glass-pearl);
+  background: #f3e3c7;
   color: var(--cream-ink);
-  border-radius: 11px;
+  border-radius: 10px;
   margin-top: 5px;
   padding: 8px 8px 6px;
   display: flex;
   flex-direction: column;
   gap: 6px;
-  box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.88);
+  border: 1px solid #d9bf96;
 }
 
 .preset-meta h3 { font-family: var(--font-display); font-size: 13.5px; color: var(--cream-ink); line-height: 1.2; }
@@ -744,25 +697,22 @@ h3 { font-family: var(--font-display); font-size: 17px; font-weight: 600; color:
 
 .preset-go:hover { background: var(--terracotta); transform: scale(1.1); }
 
-/* Liquid Glass Tutorial Card */
+/* Tutorial Card (Solid Timber + Parchment) */
 .tutorial-card {
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--rim);
-  border-top-color: var(--rim-bright);
-  border-radius: 20px;
+  background: #2b1f18;
+  border: 1.5px solid #543e30;
+  border-radius: 18px;
   padding: 6px;
   display: grid;
   grid-template-columns: 0.95fr 1.05fr;
   gap: 6px;
-  box-shadow: var(--glass-shadow);
+  box-shadow: 0 10px 22px rgba(8, 4, 2, 0.36);
 }
 
 .tutorial-thumb {
-  background: rgba(18, 11, 8, 0.5);
-  border: 1px solid rgba(255, 250, 242, 0.14);
-  border-radius: 14px;
+  background: #1d140f;
+  border: 1px solid #3c2b21;
+  border-radius: 12px;
   padding: 14px;
   display: flex;
   flex-direction: column;
@@ -773,8 +723,8 @@ h3 { font-family: var(--font-display); font-size: 17px; font-weight: 600; color:
 
 .tutorial-tag {
   align-self: flex-start;
-  background: rgba(63, 94, 52, 0.85);
-  border: 1px solid rgba(168, 224, 145, 0.45);
+  background: #3f5e34;
+  border: 1px solid #6b9358;
   color: var(--cream);
   font-size: 11px;
   font-weight: 700;
@@ -786,27 +736,27 @@ h3 { font-family: var(--font-display); font-size: 17px; font-weight: 600; color:
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: var(--glass-pearl);
+  background: #f3e3c7;
   color: var(--cream-ink);
   display: grid;
   place-items: center;
   text-decoration: none;
-  box-shadow: inset 0 2px 2px #fff, 0 8px 20px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.38);
   transition: transform 0.22s var(--ease);
 }
 
 .tutorial-play:hover { transform: scale(1.12); }
 
 .tutorial-info {
-  background: var(--glass-pearl);
-  border-radius: 14px;
+  background: #f3e3c7;
+  border-radius: 12px;
   padding: 12px 11px;
   color: var(--cream-ink);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 8px;
-  box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.9);
+  border: 1px solid #d9bf96;
 }
 
 .tutorial-info h3 { color: var(--cream-ink); font-size: 15.5px; line-height: 1.22; }
@@ -990,18 +940,14 @@ input[type="number"], select {
 }
 
 details {
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--rim);
-  border-top-color: var(--rim-bright);
-  border-radius: 16px;
+  background: #281d16;
+  border: 1.5px solid #4e392c;
+  border-radius: 14px;
   padding: 13px 16px;
   margin-bottom: 10px;
-  box-shadow: var(--glass-shadow);
 }
 
-details[open] { border-color: rgba(255, 255, 255, 0.62); }
+details[open] { border-color: var(--amber); }
 
 summary {
   font-weight: 700;
