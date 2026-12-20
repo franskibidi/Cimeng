@@ -75,6 +75,6 @@ $('rot').oninput=e=>{azT=az=+e.target.value};
 document.querySelectorAll('[data-az]').forEach(b=>b.onclick=()=>{const t=b.dataset.az;if(t!=='')azT=az+((+t-az+540)%360-180);elT=+b.dataset.el*Math.PI/180});
 $('zi').onclick=()=>distT=Math.max(22,distT*.82);$('zo').onclick=()=>distT=Math.min(90,distT*1.2);
 $('bp').onclick=()=>{exT=exT?0:1;distT=exT?Math.max(distT,70):Math.min(distT,46);$('bp').textContent=exT?'Pasang Kembali':'Bongkar Pasang 3D'};
-$('save').onclick=()=>{try{localStorage.setItem('cimeng-cfg',JSON.stringify(cfg));$('saved').textContent='Tersimpan di browser'}catch(e){$('saved').textContent='Gagal menyimpan'}};
+$('save').onclick=()=>{try{localStorage.setItem('prakarya-cfg',JSON.stringify(cfg));$('saved').textContent='Tersimpan di browser'}catch(e){$('saved').textContent='Gagal menyimpan'}};
 if(window.THREE)init3D();else $('stage3d').innerHTML='<p class="muted" style="padding:40px">Tampilan 3D butuh three.js. Pastikan terhubung internet, atau simpan three.min.js di folder js/ (lihat README).</p>';
 draw();

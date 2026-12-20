@@ -1,8 +1,9 @@
-// Simulator Lampu PVC – alur: pipa kosong → lubang → cat → warna lampu → rakit → hasil → kumpulkan
-const CFG=Object.assign({minLubang:5,submitUrl:''},window.CIMENG||{});
+// Simulator Lampu PVC Prakarya Ceria – alur: pipa kosong → lubang → cat → warna lampu → rakit → hasil → kumpulkan
+const CFG=Object.assign({minLubang:5,submitUrl:''},window.PRAKARYA||{});
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 const TW=2048,TH=1098,K=TW/279.6,R=4.45,H=15,BY=1.2,PIPE='#d4d8de';   // K = px per mm (keliling pipa 3" ≈ 279,6 mm)
-const S={stage:0,max:0,hole:3,holes:[],paint:'#18181b',tool:'brush',brush:14,lamp:'#ffd27a',asm:0,on:1,busy:0,nama:'',asal:'',msg:''};
+const S={stage:0,max:0,hole:5,shape:'circle',holes:[],paint:'#18181b',tool:'brush',brush:14,lamp:'#ffd27a',asm:0,on:1,busy:0,nama:'',asal:'',msg:''};
+const SHAPES=[['circle','Lingkaran'],['star','Bintang'],['pentagon','Segi Lima'],['hexagon','Segi Enam'],['diamond','Wajik'],['heart','Hati'],['moon','Bulan']];
 const PAINTS=[['Hitam Doff','#18181b'],['Putih','#f4f4f5'],['Navy','#1e3a8a'],['Mint','#a7f3d0'],['Emas','#d97706'],['Merah','#dc2626'],['Ungu','#7c3aed'],['Tosca','#0d9488']];
 const LAMPS=[['Warm White','#ffd27a'],['Putih Dingin','#dbeafe'],['Merah','#ff4d4d'],['Oranye','#ff9a3c'],['Hijau','#4ade80'],['Biru','#4da3ff'],['Ungu','#b575ff'],['Pink','#ff7ac6']];
 const NAMA=['Pipa','Lubang','Cat','Warna Lampu','Rakit','Hasil','Kumpulkan'];
@@ -11,14 +12,25 @@ const mk=()=>{const c=document.createElement('canvas');c.width=TW;c.height=TH;re
 let V=null,hT,pT,lastP=null,az=135,azT=135,el=.25,elT=.25,dist=40,distT=40,ty=7.5,tyT=7.5;
 
 // ---- tekstur: hc = topeng lubang (putih utuh, hitam lubang), pc = cat ----
+function drawHoleShape(g,cx,cy,r,sh){
+ g.beginPath();
+ if(sh==='star'){const ro=r*1.32,ri=r*0.54;for(let k=0;k<10;k++){const a=-Math.PI/2+k*Math.PI/5,d=k%2?ri:ro;g[k?'lineTo':'moveTo'](cx+Math.cos(a)*d,cy+Math.sin(a)*d)}g.closePath()}
+ else if(sh==='pentagon'||sh==='hexagon'){const n=sh==='pentagon'?5:6,ro=r*1.16;for(let k=0;k<n;k++){const a=-Math.PI/2+k*Math.PI*2/n;g[k?'lineTo':'moveTo'](cx+Math.cos(a)*ro,cy+Math.sin(a)*ro)}g.closePath()}
+ else if(sh==='diamond'){const ro=r*1.28;g.moveTo(cx,cy-ro);g.lineTo(cx+ro*0.78,cy);g.lineTo(cx,cy+ro);g.lineTo(cx-ro*0.78,cy);g.closePath()}
+ else if(sh==='heart'){const s=r*1.1;g.moveTo(cx,cy+s*0.85);g.bezierCurveTo(cx-s*1.25,cy+s*0.15,cx-s*1.1,cy-s*0.95,cx,cy-s*0.35);g.bezierCurveTo(cx+s*1.1,cy-s*0.95,cx+s*1.25,cy+s*0.15,cx,cy+s*0.85);g.closePath()}
+ else if(sh==='moon'){const ro=r*1.2;g.arc(cx,cy,ro,0.35*Math.PI,1.65*Math.PI,false);g.quadraticCurveTo(cx-ro*0.25,cy,cx+Math.cos(0.35*Math.PI)*ro,cy+Math.sin(0.35*Math.PI)*ro);g.closePath()}
+ else{g.arc(cx,cy,r,0,Math.PI*2)}
+ g.fill();
+}
 function drawHoles(){hg.fillStyle='#fff';hg.fillRect(0,0,TW,TH);hg.fillStyle='#000';
- for(const h of S.holes)for(const o of[-TW,0,TW]){hg.beginPath();hg.arc(h.x+o,h.y,h.d/2*K,0,7);hg.fill()}if(hT)hT.needsUpdate=true}
+ for(const h of S.holes)for(const o of[-TW,0,TW])drawHoleShape(hg,h.x+o,h.y,h.d/2*K,h.s||'circle');
+ if(hT)hT.needsUpdate=true}
 function fillPaint(c){pg.fillStyle=c;pg.fillRect(0,0,TW,TH);if(pT)pT.needsUpdate=true}
 function stroke(uv){const p={x:uv.x*TW,y:(1-uv.y)*TH},r=S.brush/2*K,a=lastP&&Math.abs(p.x-lastP.x)<TW/2?lastP:p;pg.fillStyle=S.paint;
  const n=Math.max(1,Math.ceil(Math.hypot(p.x-a.x,p.y-a.y)/(r/2)));
  for(let i=0;i<=n;i++)for(const o of[-TW,0,TW]){pg.beginPath();pg.arc(a.x+(p.x-a.x)*i/n+o,a.y+(p.y-a.y)*i/n,r,0,7);pg.fill()}
  lastP=p;pT.needsUpdate=true}
-function drill(uv){S.holes.push({x:uv.x*TW,y:(1-uv.y)*TH,d:S.hole});drawHoles();ui()}
+function drill(uv){S.holes.push({x:uv.x*TW,y:(1-uv.y)*TH,d:S.hole,s:S.shape});drawHoles();ui()}
 
 // ---- 3D ----
 function init3D(){
@@ -75,7 +87,7 @@ function init3D(){
 const sw=(arr,cur,a)=>arr.map(([n,c])=>`<span class="sw${c==cur?' active':''}" title="${n}" data-a="${a}" data-v="${c}" style="background:${c}"></span>`).join('');
 const P=[
  {t:'Pipa Kosong (Bahan Dasar)',hint:'Seret untuk memutar • scroll untuk zoom',h:()=>`<p class="muted">Bahan dasarnya pipa PVC 3 inci sepanjang 15 cm. Masih polos: belum ada lubang dan cat. Putar dan perhatikan dulu bentuknya.</p>`},
- {t:'Buat Lubang',hint:'Klik bagian pipa yang ingin dibor • seret untuk memutar',h:()=>`<p class="muted">Klik pipa di tempat yang ingin dibor. Setiap klik membuat satu lubang. Atur diameter mata bor sesukamu.</p><span class="lbl">Preset mata bor</span><div class="chips">${[3,5,8,12].map(v=>`<button class="chip${v==S.hole?' active':''}" data-a="hole" data-v="${v}">${v} mm</button>`).join('')}</div>
+ {t:'Buat Lubang',hint:'Klik bagian pipa yang ingin dibor • seret untuk memutar',h:()=>`<p class="muted">Pilih bentuk dan ukuran bor, lalu klik permukaan pipa. Setiap klik membuat satu lubang sesuai bentuk yang kamu pilih.</p><span class="lbl">Bentuk lubang bor</span><div class="chips">${SHAPES.map(([id,nm])=>`<button class="chip${id===S.shape?' active':''}" data-a="shape" data-v="${id}">${nm}</button>`).join('')}</div><span class="lbl">Preset mata bor</span><div class="chips">${[3,5,8,12].map(v=>`<button class="chip${v==S.hole?' active':''}" data-a="hole" data-v="${v}">${v} mm</button>`).join('')}</div>
   <span class="lbl">Atur diameter sendiri: <b id="hdv">${S.hole}</b> mm</span><input type="range" data-i="hd" min="2" max="15" step="0.5" value="${S.hole}">
   <p style="margin:12px 0"><b>${S.holes.length}</b> lubang <span class="muted">(minimal ${CFG.minLubang} untuk lanjut)</span></p><div class="chips"><button class="chip" data-a="undo">Batalkan</button><button class="chip" data-a="clear">Hapus semua</button></div>`},
  {t:'Warnai Pipa',hint:'Seret di atas pipa untuk mengecat • seret di luar pipa untuk memutar',h:()=>`<p class="muted">Pilih warna, lalu gambar langsung di permukaan pipa dengan kuas, atau semprot seluruh pipa.</p><span class="lbl">Warna cat</span><div class="chips">${sw(PAINTS,S.paint,'paint')}<input type="color" data-i="pc" value="${S.paint}"></div>
@@ -103,8 +115,8 @@ function go(n){S.stage=n;S.max=Math.max(S.max,n);if(n===6)S.on=1;
 
 // ---- simpan & kumpulkan ----
 const slug=()=>(S.nama.trim()||'peserta').replace(/\W+/g,'_'),dl=(n,u)=>{const a=document.createElement('a');a.href=u;a.download=n;a.click()};
-const project=()=>({app:'cimeng-pvc-simulator',versi:1,waktu:new Date().toISOString(),peserta:{nama:S.nama,asal:S.asal},
- desain:{jumlah_lubang:S.holes.length,lubang:S.holes.map(h=>({u:+(h.x/TW).toFixed(4),v:+(h.y/TH).toFixed(4),diameter_mm:h.d})),warna_lampu:S.lamp,tekstur_cat:pc.toDataURL('image/png')}});
+const project=()=>({app:'prakarya-ceria-simulator',versi:1,waktu:new Date().toISOString(),peserta:{nama:S.nama,asal:S.asal},
+ desain:{jumlah_lubang:S.holes.length,lubang:S.holes.map(h=>({u:+(h.x/TW).toFixed(4),v:+(h.y/TH).toFixed(4),diameter_mm:h.d,bentuk:h.s||'circle'})),warna_lampu:S.lamp,tekstur_cat:pc.toDataURL('image/png')}});
 async function send(){if(!S.nama.trim()){S.msg='⚠ Isi nama peserta dulu.';return}
  const body=JSON.stringify({...project(),gambar:V.snap()});
  if(!CFG.submitUrl){act.png();act.json();S.msg='Alamat pengumpulan belum diatur penyelenggara. Gambar dan proyek sudah diunduh: kirim kedua file itu ke penyelenggara.';return}
@@ -112,7 +124,7 @@ async function send(){if(!S.nama.trim()){S.msg='⚠ Isi nama peserta dulu.';retu
  try{const r=await fetch(CFG.submitUrl,{method:'POST',headers:{'Content-Type':'text/plain'},body});if(!r.ok)throw 0;S.msg='✓ Karya berhasil dikumpulkan. Terima kasih!'}
  catch(e){act.png();act.json();S.msg='Gagal mengirim (cek koneksi). File sudah diunduh: kirim manual ke penyelenggara.'}ui()}
 
-const act={hole:v=>S.hole=+v,undo:()=>{S.holes.pop();drawHoles()},clear:()=>{if(!S.holes.length||confirm('Hapus semua lubang?')){S.holes=[];drawHoles()}},
+const act={hole:v=>S.hole=+v,shape:v=>S.shape=v,undo:()=>{S.holes.pop();drawHoles()},clear:()=>{if(!S.holes.length||confirm('Hapus semua lubang?')){S.holes=[];drawHoles()}},
  paint:v=>{S.paint=v;S.tool='brush'},tool:v=>S.tool=v,fill:()=>fillPaint(S.paint),reset:()=>fillPaint(PIPE),lamp:v=>S.lamp=v,
  asm:()=>{if(S.asm<4)S.asm++},auto:()=>{S.busy=1;(function t(){if(S.asm<4){S.asm++;ui();setTimeout(t,1500)}else{S.busy=0;ui()}})()},
  onoff:()=>S.on=S.on?0:1,png:()=>dl('lampu-'+slug()+'.png',V.snap()),

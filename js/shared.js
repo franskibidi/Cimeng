@@ -15,7 +15,7 @@ window.DEFAULT_CFG = {
 window.loadCfg = function () {
   const base = { ...window.DEFAULT_CFG };
   try {
-    const raw = localStorage.getItem('cimeng-cfg');
+    const raw = localStorage.getItem('prakarya-cfg');
     if (raw) Object.assign(base, JSON.parse(raw));
   } catch (e) {}
   return base;
@@ -109,7 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
         color: link.dataset.presetColor || '#18181b'
       };
       try {
-        localStorage.setItem('cimeng-cfg', JSON.stringify(next));
+        localStorage.setItem('prakarya-cfg', JSON.stringify(next));
       } catch (e) {}
     });
   });
