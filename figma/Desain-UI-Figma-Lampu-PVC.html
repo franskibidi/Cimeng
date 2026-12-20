@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Figma Design UI - Lampu Tidur Estetik Pipa PVC</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  body { background-color: #0e0f12; color: #f4f4f5; padding: 60px; display: flex; flex-direction: column; gap: 80px; }
+  .section-title { font-size: 24px; font-weight: 700; color: #fbbf24; margin-bottom: 24px; letter-spacing: -0.02em; }
+  .canvas-row { display: flex; gap: 40px; flex-wrap: nowrap; align-items: flex-start; }
+
+  /* Mobile Frame 390x844 */
+  .mobile-frame {
+    width: 390px;
+    height: 844px;
+    background: #141519;
+    border-radius: 36px;
+    border: 1px solid #27272a;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+  .badge {
+    display: inline-block;
+    background: rgba(245, 158, 11, 0.15);
+    color: #fbbf24;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    width: fit-content;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: #09090b;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 16px;
+    border-radius: 16px;
+    text-align: center;
+    width: 100%;
+  }
+  .card {
+    background: #1c1d22;
+    border: 1px solid #2a2b32;
+    border-radius: 18px;
+    padding: 16px;
+  }
+  .lamp-preview {
+    width: 100%;
+    height: 290px;
+    background: radial-gradient(circle at center, rgba(245, 158, 11, 0.28) 0%, rgba(20, 21, 25, 0) 70%);
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border: 1px solid #26272e;
+  }
+  .swatch-row { display: flex; gap: 12px; margin-top: 10px; }
+  .swatch { width: 32px; height: 32px; border-radius: 50%; border: 2px solid #3f3f46; }
+  .swatch.active { border-color: #fbbf24; box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.25); }
+
+  /* Desktop Frame 1440px */
+  .desktop-frame {
+    width: 1440px;
+    background: #121317;
+    border-radius: 24px;
+    border: 1px solid #27272a;
+    padding: 48px 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+  }
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #23242a;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 48px;
+    align-items: center;
+  }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .row-between { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #27272a; font-size: 13px; }
+</style>
+</head>
+<body>
+
+  <!-- SECTION 1: MOBILE APP FRAMES (5 SCREENS) -->
+  <div>
+    <div class="section-title">01. Mobile App Prototype Frames (390 × 844 px)</div>
+    <div class="canvas-row">
+
+      <!-- Screen 1: Splash & Onboarding -->
+      <div class="mobile-frame">
+        <div>
+          <span class="badge">DIY & Eco-Friendly Craft</span>
+          <h1 style="font-size: 28px; line-height: 1.2; margin-top: 16px; font-weight: 800;">Lampu Tidur Estetik dari Pipa PVC</h1>
+          <p style="color: #a1a1aa; font-size: 13px; line-height: 1.6; margin-top: 10px;">Cahaya warm white redup yang ramah produksi melatonin untuk kualitas deep sleep maksimal.</p>
+        </div>
+
+        <div class="lamp-preview" style="height: 340px;">
+          <svg width="160" height="250" viewBox="0 0 160 250">
+            <defs>
+              <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.7"/>
+                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <circle cx="80" cy="120" r="78" fill="url(#glow1)"/>
+            <rect x="42" y="30" width="76" height="170" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
+            <ellipse cx="80" cy="30" rx="38" ry="8" fill="#27272a" stroke="#fbbf24" stroke-width="1"/>
+            <!-- Stars & Dots -->
+            <circle cx="62" cy="60" r="3.5" fill="#fde68a"/>
+            <circle cx="96" cy="65" r="3" fill="#fde68a"/>
+            <circle cx="80" cy="85" r="4.5" fill="#fbbf24"/>
+            <circle cx="60" cy="110" r="3" fill="#fde68a"/>
+            <circle cx="98" cy="115" r="4" fill="#fbbf24"/>
+            <circle cx="78" cy="140" r="3.5" fill="#fde68a"/>
+            <circle cx="64" cy="165" r="4" fill="#fbbf24"/>
+            <circle cx="95" cy="168" r="3" fill="#fde68a"/>
+            <!-- Wooden Base -->
+            <rect x="32" y="198" width="96" height="18" rx="6" fill="#92400e"/>
+          </svg>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <div class="btn-primary">Mulai Eksplorasi 360°</div>
+          <p style="text-align: center; font-size: 11px; color: #71717a;">Pipa PVC 3 Inci • LED USB 5V • Dudukan Kayu</p>
+        </div>
+      </div>
+
+      <!-- Screen 2: 360 Customizer -->
+      <div class="mobile-frame">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <div>
+            <h2 style="font-size: 18px; font-weight: 700;">Customizer 360°</h2>
+            <p style="font-size: 12px; color: #a1a1aa;">Putar & atur pola cahaya</p>
+          </div>
+          <span class="badge">LED ON • Warm</span>
+        </div>
+
+        <div class="lamp-preview" style="height: 270px;">
+          <svg width="150" height="220" viewBox="0 0 160 250">
+            <rect x="42" y="25" width="76" height="175" rx="10" fill="#18181b" stroke="#fbbf24" stroke-width="1.5"/>
+            <circle cx="65" cy="55" r="4" fill="#fbbf24"/>
+            <circle cx="95" cy="55" r="4" fill="#fbbf24"/>
+            <circle cx="80" cy="80" r="5" fill="#fde68a"/>
+            <circle cx="65" cy="105" r="4" fill="#fbbf24"/>
+            <circle cx="95" cy="105" r="4" fill="#fbbf24"/>
+            <circle cx="80" cy="130" r="5" fill="#fde68a"/>
+            <circle cx="65" cy="155" r="4" fill="#fbbf24"/>
+            <circle cx="95" cy="155" r="4" fill="#fbbf24"/>
+            <rect x="32" y="198" width="96" height="18" rx="6" fill="#92400e"/>
+          </svg>
+          <div style="position: absolute; bottom: 12px; background: rgba(0,0,0,0.65); padding: 4px 12px; border-radius: 99px; font-size: 11px; color: #fbbf24;">
+            Sudut Rotasi: 135° (360° View)
+          </div>
+        </div>
+
+        <div class="card" style="display: flex; flex-direction: column; gap: 14px;">
+          <div>
+            <div style="font-size: 12px; color: #a1a1aa; font-weight: 600;">Warna Cat Semprot PVC</div>
+            <div class="swatch-row">
+              <div class="swatch active" style="background: #18181b;" title="Hitam Doff"></div>
+              <div class="swatch" style="background: #f4f4f5;" title="Putih"></div>
+              <div class="swatch" style="background: #1e3a8a;" title="Navy"></div>
+              <div class="swatch" style="background: #a7f3d0;" title="Mint Pastel"></div>
+              <div class="swatch" style="background: #d97706;" title="Emas Modern"></div>
+            </div>
+          </div>
+
+          <div>
+            <div style="font-size: 12px; color: #a1a1aa; font-weight: 600; margin-bottom: 8px;">Pola Ukir & Bor</div>
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; font-size: 11px;">
+              <div style="background: rgba(245,158,11,0.2); border: 1px solid #f59e0b; padding: 8px 4px; border-radius: 10px; color: #fbbf24;">Bintang</div>
+              <div style="background: #27272a; padding: 8px 4px; border-radius: 10px;">Polkadot</div>
+              <div style="background: #27272a; padding: 8px 4px; border-radius: 10px;">Spiral</div>
+              <div style="background: #27272a; padding: 8px 4px; border-radius: 10px;">Gradasi</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="btn-primary">Simpan Konfigurasi</div>
+      </div>
+
+      <!-- Screen 3: Exploded View 3D -->
+      <div class="mobile-frame">
+        <div>
+          <span class="badge">Anatomi Produk</span>
+          <h2 style="font-size: 20px; font-weight: 700; margin-top: 10px;">Exploded View Komponen</h2>
+          <p style="font-size: 12px; color: #a1a1aa;">Susunan perakitan lampu tidur PVC 3 inci</p>
+        </div>
+
+        <div class="lamp-preview" style="height: 310px; flex-direction: column; gap: 14px;">
+          <div style="width: 74px; height: 95px; background: #27272a; border: 1.5px dashed #fbbf24; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #fde68a;">Pipa PVC 3"</div>
+          <div style="width: 36px; height: 55px; background: #f59e0b; border-radius: 6px; box-shadow: 0 0 24px #f59e0b; display: flex; align-items: center; justify-content: center; font-size: 9px; color: #000; font-weight: 700;">LED 5V</div>
+          <div style="width: 96px; height: 22px; background: #92400e; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #fff;">Dudukan Kayu</div>
+        </div>
+
+        <div class="card" style="display: flex; flex-direction: column; gap: 8px;">
+          <div class="row-between"><span>1. Kap Lampu</span><strong>Pipa PVC 3 Inci (SCH 40)</strong></div>
+          <div class="row-between"><span>2. Pencahayaan</span><strong>LED USB 5V Warm White</strong></div>
+          <div class="row-between" style="border: none;"><span>3. Base & Rangka</span><strong>Dudukan Kayu + Lem</strong></div>
+        </div>
+      </div>
+
+      <!-- Screen 4: DIY & K3 Guide -->
+      <div class="mobile-frame">
+        <div>
+          <span class="badge">Standar Keselamatan & Kerja</span>
+          <h2 style="font-size: 20px; font-weight: 700; margin-top: 10px;">Panduan DIY & K3</h2>
+        </div>
+
+        <div class="card">
+          <div style="font-size: 13px; font-weight: 700; color: #fbbf24; margin-bottom: 10px;">Checklist APD Wajib (K3)</div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 12px;">
+            <div style="background: #27272a; padding: 10px; border-radius: 10px;">✓ Kacamata Safety</div>
+            <div style="background: #27272a; padding: 10px; border-radius: 10px;">✓ Masker Debu</div>
+            <div style="background: #27272a; padding: 10px; border-radius: 10px;">✓ Sarung Tangan</div>
+            <div style="background: #27272a; padding: 10px; border-radius: 10px;">✓ Jepit Klem Pipa</div>
+          </div>
+        </div>
+
+        <div class="card" style="display: flex; flex-direction: column; gap: 10px;">
+          <div style="font-size: 13px; font-weight: 700;">Tahapan Produksi</div>
+          <div style="font-size: 12px; color: #d4d4d8;"><strong>01. Potong & Sketsa:</strong> Potong PVC 3" dengan gergaji besi, gambar pola pakai spidol.</div>
+          <div style="font-size: 12px; color: #d4d4d8;"><strong>02. Pengeboran:</strong> Gunakan mata bor 3 mm, 5 mm, dan 8 mm secara bertahap.</div>
+          <div style="font-size: 12px; color: #d4d4d8;"><strong>03. Amplas & Cat:</strong> Haluskan permukaan lalu semprot cat di ruang berventilasi.</div>
+          <div style="font-size: 12px; color: #d4d4d8;"><strong>04. Perakitan:</strong> Pasang modul LED USB 5V warm white pada dudukan kayu.</div>
+        </div>
+
+        <div class="btn-primary">Lanjut ke Hitung HPP</div>
+      </div>
+
+      <!-- Screen 5: HPP & Business Calculator -->
+      <div class="mobile-frame">
+        <div>
+          <span class="badge">Analisis Peluang Usaha</span>
+          <h2 style="font-size: 20px; font-weight: 700; margin-top: 10px;">Kalkulator HPP & Harga Jual</h2>
+          <p style="font-size: 12px; color: #a1a1aa;">Estimasi biaya produksi & margin keuntungan</p>
+        </div>
+
+        <div class="card" style="display: flex; flex-direction: column; gap: 10px;">
+          <div class="row-between"><span style="color: #a1a1aa;">HPP Bahan Produksi</span><strong>Rp66.750</strong></div>
+          <div class="row-between"><span style="color: #a1a1aa;">Biaya Tenaga Kerja</span><strong>Rp15.000</strong></div>
+          <div class="row-between"><span style="color: #a1a1aa;">Total Modal (HPP)</span><strong>Rp81.750</strong></div>
+          <div class="row-between" style="border: none;"><span style="color: #a1a1aa;">Margin Keuntungan</span><strong style="color: #34d399;">30% (+Rp24.525)</strong></div>
+        </div>
+
+        <div style="background: linear-gradient(135deg, rgba(245,158,11,0.2), rgba(217,119,6,0.05)); border: 1px solid rgba(245,158,11,0.4); border-radius: 20px; padding: 20px; text-align: center;">
+          <div style="font-size: 12px; color: #fbbf24; font-weight: 600;">Rekomendasi Harga Jual</div>
+          <div style="font-size: 32px; font-weight: 800; color: #fff; margin-top: 4px;">Rp106.000</div>
+          <div style="font-size: 11px; color: #a1a1aa; margin-top: 4px;">Siap dipasarkan sebagai produk kerajinan bernilai jual</div>
+        </div>
+
+        <div class="btn-primary">Export Laporan & Desain</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SECTION 2: DESKTOP WEBSITE FRAME (1440px) -->
+  <div>
+    <div class="section-title">02. Desktop Website Frame (1440 px)</div>
+    <div class="desktop-frame">
+      <!-- Navbar -->
+      <div class="navbar">
+        <div style="font-weight: 800; font-size: 18px; color: #fbbf24;">LUMINA<span style="color: #fff;">PVC</span></div>
+        <div style="display: flex; gap: 32px; font-size: 14px; color: #a1a1aa;">
+          <span>Konfigurator 360°</span>
+          <span>Komponen 3D</span>
+          <span>Panduan DIY & K3</span>
+          <span>Kalkulator HPP</span>
+        </div>
+        <div style="background: #f59e0b; color: #09090b; font-weight: 700; font-size: 13px; padding: 10px 20px; border-radius: 10px;">Coba Prototype</div>
+      </div>
+
+      <!-- Hero Grid -->
+      <div class="hero-grid">
+        <div style="display: flex; flex-direction: column; gap: 20px;">
+          <span class="badge">Inovasi Kerajinan Pipa PVC 3 Inci</span>
+          <h1 style="font-size: 46px; font-weight: 800; line-height: 1.15;">Lampu Tidur Estetik <span style="color: #fbbf24;">Ukiran Pipa PVC</span></h1>
+          <p style="font-size: 16px; color: #a1a1aa; line-height: 1.6;">Ubah potongan pipa paralon biasa menjadi lampu tidur bernilai seni tinggi. Cahaya LED 5V warm white membantu relaksasi tanpa mengganggu hormon melatonin saat tidur.</p>
+          <div style="display: flex; gap: 16px; margin-top: 8px;">
+            <div style="background: #f59e0b; color: #09090b; font-weight: 700; padding: 14px 28px; border-radius: 12px;">Eksplorasi 360°</div>
+            <div style="background: #1c1d22; border: 1px solid #3f3f46; padding: 14px 28px; border-radius: 12px;">Lihat Panduan DIY</div>
+          </div>
+        </div>
+
+        <div class="lamp-preview" style="height: 360px;">
+          <svg width="200" height="280" viewBox="0 0 160 250">
+            <rect x="42" y="25" width="76" height="175" rx="10" fill="#18181b" stroke="#fbbf24" stroke-width="2"/>
+            <circle cx="65" cy="55" r="4" fill="#fbbf24"/>
+            <circle cx="95" cy="55" r="4" fill="#fbbf24"/>
+            <circle cx="80" cy="80" r="5" fill="#fde68a"/>
+            <circle cx="65" cy="105" r="4" fill="#fbbf24"/>
+            <circle cx="95" cy="105" r="4" fill="#fbbf24"/>
+            <circle cx="80" cy="130" r="5" fill="#fde68a"/>
+            <circle cx="65" cy="155" r="4" fill="#fbbf24"/>
+            <circle cx="95" cy="155" r="4" fill="#fbbf24"/>
+            <rect x="32" y="198" width="96" height="18" rx="6" fill="#92400e"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Bottom Summary Cards -->
+      <div class="grid-3">
+        <div class="card">
+          <h3 style="color: #fbbf24; font-size: 16px; margin-bottom: 8px;">01. Bahan & Alat Utama</h3>
+          <p style="font-size: 13px; color: #a1a1aa; line-height: 1.6;">Pipa PVC 3 inci, LED USB 5V warm white, dudukan kayu, cat semprot, gergaji besi, mata bor (3, 5, 8 mm), amplas, dan spidol.</p>
+        </div>
+        <div class="card">
+          <h3 style="color: #fbbf24; font-size: 16px; margin-bottom: 8px;">02. Keselamatan Kerja (K3)</h3>
+          <p style="font-size: 13px; color: #a1a1aa; line-height: 1.6;">Wajib gunakan kacamata pelindung, masker, sarung tangan, jepit pipa dengan klem, serta hindari membakar/memanaskan PVC.</p>
+        </div>
+        <div class="card">
+          <h3 style="color: #fbbf24; font-size: 16px; margin-bottom: 8px;">03. Analisis Peluang Bisnis</h3>
+          <p style="font-size: 13px; color: #a1a1aa; line-height: 1.6;">HPP Bahan Rp66.750 + Tenaga Kerja Rp15.000 dengan target margin 30% menghasilkan harga jual kompetitif Rp106.000/unit.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

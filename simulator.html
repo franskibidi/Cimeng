@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulator 7 Tahap | CIMENG PVC</title>
+  <link rel="stylesheet" href="css/sim.css">
+</head>
+<body>
+  <section id="start">
+    <div class="box">
+      <h1>Rancang <em>Lampu Tidurmu</em> Sendiri</h1>
+      <p class="muted">Mulai dari pipa kosong. Tandai titik bor, semprot cat, pilih warna cahaya LED, rakit bagiannya, lalu simpan karyamu.</p>
+      <ol class="flow">
+        <li>Pipa kosong</li>
+        <li>Buat lubang</li>
+        <li>Cat pipa</li>
+        <li>Warna lampu</li>
+        <li>Rakit</li>
+        <li>Hasil akhir</li>
+        <li>Kumpulkan</li>
+      </ol>
+      <div class="start-actions">
+        <button class="btn" id="go" type="button">Mulai Simulasi</button>
+        <a class="btn ghost" href="index.html">Kembali ke Beranda</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="app" hidden>
+    <header class="top">
+      <div class="top-brand">
+        <a class="logo" href="index.html">CIMENG<span>PVC</span></a>
+        <a class="chip" id="home" href="konfigurator.html" style="text-decoration:none">Konfigurator</a>
+      </div>
+      <ol id="steps"></ol>
+    </header>
+    <div class="wrap">
+      <div id="stage3d">
+        <canvas id="lamp" aria-label="Kanvas 3D simulator lampu PVC"></canvas>
+        <div class="hud">
+          <label class="chip"><input type="checkbox" id="auto"> Putar otomatis</label>
+          <span>
+            <button class="chip" id="zi" type="button" aria-label="Perbesar">+</button>
+            <button class="chip" id="zo" type="button" aria-label="Perkecil">−</button>
+          </span>
+        </div>
+        <p class="hint" id="hint"></p>
+      </div>
+      <aside class="card">
+        <h2 id="pt"></h2>
+        <div id="panel"></div>
+        <div class="nav2">
+          <button class="btn ghost" id="bk" type="button">Kembali</button>
+          <button class="btn" id="nx" type="button">Lanjut</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/sim.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Konfigurator 360° | CIMENG PVC</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="mobile-bar">
+    <a class="mobile-brand" href="index.html">
+      <span class="brand-emblem" style="width:36px;height:36px;" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6M10 21h4M8 14c-1.5-1.2-2.5-3-2.5-5a6.5 6.5 0 1 1 13 0c0 2-1 3.8-2.5 5-.7.6-1 1.4-1 2.2V17H9v-.8c0-.8-.3-1.6-1-2.2z"/></svg>
+      </span>
+      <span class="logo">CIMENG<span>PVC</span></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Buka menu navigasi">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="nav-backdrop" id="nav-backdrop"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Menu utama">
+      <a class="brand-crest" href="index.html">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 6h8l1 10H7L8 6z"/><path d="M6 16h12v2H6z"/><path d="M10 3h4v3h-4z"/><circle cx="12" cy="11" r="1.5" fill="currentColor"/></svg>
+        </span>
+        <span class="logo">CIMENG<span>PVC</span></span>
+        <span class="brand-sub">Workshop Lampu Paralon</span>
+      </a>
+
+      <nav class="side-nav" aria-label="Navigasi halaman">
+        <a href="index.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+          Beranda
+        </a>
+        <a href="konfigurator.html" aria-current="page">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 0 0 18"/></svg>
+          Konfigurator 360°
+        </a>
+        <a href="komponen.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+          Komponen 3D
+        </a>
+        <a href="panduan.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          Panduan DIY &amp; K3
+        </a>
+        <a href="hpp.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h4M8 15h2M12 15h4"/></svg>
+          Kalkulator HPP
+        </a>
+      </nav>
+
+      <div class="side-window-box" aria-hidden="true">
+        <svg width="120" height="92" viewBox="0 0 120 92" fill="none">
+          <path d="M16 82V42a44 36 0 0 1 88 0v40H16z" fill="#46312d" stroke="#806049" stroke-width="2"/>
+          <circle cx="80" cy="30" r="9" fill="#ffd175"/>
+          <path d="M60 6v76M16 48h88" stroke="#61412d" stroke-width="2"/>
+          <rect x="46" y="46" width="28" height="32" rx="4" fill="#2b1e18" stroke="#ebd5b0" stroke-width="1.5"/>
+          <circle cx="55" cy="57" r="2.2" fill="#ffd175"/><circle cx="65" cy="63" r="2.2" fill="#ffd175"/><circle cx="56" cy="70" r="2" fill="#ffd175"/>
+          <rect x="40" y="76" width="40" height="6" rx="2" fill="#8c6042"/>
+          <path d="M16 74c8-6 14-4 18 4H16v-4z" fill="#7ba368"/>
+          <path d="M104 72c-7-6-13-4-17 6h17v-6z" fill="#49693d"/>
+        </svg>
+        <a class="btn btn-sm" href="simulator.html">Simulator 7 Tahap</a>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <div class="topbar">
+        <div class="search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input class="search-input" id="site-search" type="search" placeholder="Cari lampu, desain pola, K3, atau kalkulator..." aria-label="Cari fitur di website">
+          <div class="search-results" id="search-results" hidden></div>
+        </div>
+        <div class="top-actions">
+          <a class="icon-circle" href="komponen.html" title="Komponen 3D" aria-label="Buka Komponen 3D">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/></svg>
+          </a>
+          <a class="icon-circle" href="simulator.html" title="Simulator Rakit" aria-label="Buka Simulator Rakit">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="7 5 19 12 7 19 7 5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <main class="container">
+        <div class="page-head anim-in">
+          <div>
+            <h1>Konfigurator 360°</h1>
+            <p class="muted">Seret untuk memutar dan memiringkan, scroll untuk zoom. Atur warna cat, pola, dan lubang bor.</p>
+          </div>
+          <a class="btn btn-sm" href="simulator.html">Buat Kreasimu Sendiri</a>
+        </div>
+
+        <div class="grid-2">
+          <div class="stage anim-in anim-d1" id="stage3d">
+            <canvas id="lamp" aria-label="Pratinjau 3D lampu pipa PVC"></canvas>
+            <div class="hud">
+              <button class="chip" id="bp" type="button">Bongkar Pasang 3D</button>
+              <label class="chip"><input type="checkbox" id="lit" checked> Lampu Nyala</label>
+            </div>
+            <div class="hud2">
+              <span class="muted">Sudut:</span>
+              <button class="chip" type="button" data-az="0" data-el="14">Depan</button>
+              <button class="chip" type="button" data-az="90" data-el="14">Samping</button>
+              <button class="chip" type="button" data-az="180" data-el="14">Belakang</button>
+              <button class="chip" type="button" data-az="" data-el="85">Atas</button>
+              <button class="chip" id="zi" type="button" aria-label="Perbesar tampilan">+</button>
+              <button class="chip" id="zo" type="button" aria-label="Perkecil tampilan">−</button>
+            </div>
+          </div>
+
+          <div class="panel anim-in anim-d2">
+            <div class="panel-ribbon">
+              <h3>Panel Desain Lampu</h3>
+              <span>Real-time 3D</span>
+            </div>
+
+            <span class="lbl">Warna Cat Semprot PVC</span>
+            <div class="chips" id="sw"></div>
+
+            <span class="lbl">Pola Ukir &amp; Bor</span>
+            <div class="chips">
+              <button class="chip" type="button" data-k="pattern" data-v="bintang">Bintang</button>
+              <button class="chip" type="button" data-k="pattern" data-v="polkadot">Polkadot</button>
+              <button class="chip" type="button" data-k="pattern" data-v="spiral">Spiral</button>
+              <button class="chip" type="button" data-k="pattern" data-v="gradasi">Gradasi</button>
+            </div>
+
+            <span class="lbl">Mode</span>
+            <div class="chips">
+              <button class="chip" type="button" data-k="mode" data-v="bor">Bor tembus (LED menyala)</button>
+              <button class="chip" type="button" data-k="mode" data-v="ukir">Ukir (tidak tembus)</button>
+            </div>
+
+            <span class="lbl">Diameter mata bor</span>
+            <div class="chips">
+              <button class="chip" type="button" data-k="dia" data-v="3">3 mm</button>
+              <button class="chip" type="button" data-k="dia" data-v="5">5 mm</button>
+              <button class="chip" type="button" data-k="dia" data-v="8">8 mm</button>
+              <button class="chip" type="button" data-k="dia" data-v="mix">Campur</button>
+            </div>
+
+            <label class="lbl" for="density">Kerapatan pola: <b id="dv"></b></label>
+            <input type="range" id="density" min="3" max="10">
+
+            <label class="lbl" for="rot">Rotasi: <b id="rv"></b>°</label>
+            <input type="range" id="rot" min="0" max="360">
+
+            <label class="lbl" for="int">Intensitas LED 5V: <b id="iv"></b>%</label>
+            <input type="range" id="int" min="0" max="100">
+
+            <label class="check-row"><input type="checkbox" id="auto"> Putar otomatis</label>
+
+            <div style="margin-top: 18px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+              <button class="btn" id="save" type="button">Simpan Konfigurasi</button>
+              <span class="muted" id="saved" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <span>CIMENG PVC, Workshop Kerajinan Lampu Tidur Pipa Paralon</span>
+        <span>Semua fitur berjalan lokal di browser Anda</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/shared.js?v=3"></script>
+  <script src="js/patterns.js?v=3"></script>
+  <script src="js/room3d.js?v=3"></script>
+  <script src="js/lamp.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda | CIMENG PVC</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="mobile-bar">
+    <a class="mobile-brand" href="index.html">
+      <span class="brand-emblem" style="width:38px;height:38px;" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="7" y="6" width="10" height="11" rx="2" fill="#eea440"/><rect x="5" y="17" width="14" height="3" rx="1" fill="#8c6042"/><circle cx="12" cy="11" r="2" fill="#fff4df"/></svg>
+      </span>
+      <span class="logo">CIMENG<span>PVC</span></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Buka menu navigasi">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="nav-backdrop" id="nav-backdrop"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Menu utama">
+      <a class="brand-crest" href="index.html">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <path d="M13 4h6v3h-6z" fill="#ebd5b0"/>
+            <rect x="9" y="7" width="14" height="16" rx="2" fill="#4b362a" stroke="#f6e7cc" stroke-width="1.5"/>
+            <circle cx="16" cy="15" r="4" fill="#ffd175"/>
+            <rect x="7" y="23" width="18" height="4" rx="1.5" fill="#8c6042"/>
+          </svg>
+        </span>
+        <span class="logo">CIMENG<span>PVC</span></span>
+        <span class="brand-sub">Workshop Lampu Paralon</span>
+      </a>
+
+      <nav class="side-nav" aria-label="Navigasi halaman">
+        <a href="index.html" aria-current="page">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+          Beranda
+        </a>
+        <a href="konfigurator.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 0 0 18"/></svg>
+          Konfigurator 360°
+        </a>
+        <a href="komponen.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+          Komponen 3D
+        </a>
+        <a href="panduan.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          Panduan DIY &amp; K3
+        </a>
+        <a href="hpp.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h4M8 15h2M12 15h4"/></svg>
+          Kalkulator HPP
+        </a>
+      </nav>
+
+      <div class="side-window-box" aria-hidden="true">
+        <svg width="120" height="92" viewBox="0 0 120 92" fill="none">
+          <path d="M16 82V42a44 36 0 0 1 88 0v40H16z" fill="#46312d" stroke="#806049" stroke-width="2"/>
+          <circle cx="80" cy="30" r="9" fill="#ffd175"/>
+          <path d="M60 6v76M16 48h88" stroke="#61412d" stroke-width="2"/>
+          <rect x="46" y="46" width="28" height="32" rx="4" fill="#2b1e18" stroke="#ebd5b0" stroke-width="1.5"/>
+          <circle cx="55" cy="57" r="2.2" fill="#ffd175"/><circle cx="65" cy="63" r="2.2" fill="#ffd175"/><circle cx="56" cy="70" r="2" fill="#ffd175"/>
+          <rect x="40" y="76" width="40" height="6" rx="2" fill="#8c6042"/>
+          <path d="M16 74c8-6 14-4 18 4H16v-4z" fill="#7ba368"/>
+          <path d="M104 72c-7-6-13-4-17 6h17v-6z" fill="#49693d"/>
+        </svg>
+        <a class="btn btn-sm" href="simulator.html">Simulator 7 Tahap</a>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <div class="topbar">
+        <div class="search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input class="search-input" id="site-search" type="search" placeholder="Cari lampu, desain pola, K3, atau kalkulator..." aria-label="Cari fitur di website">
+          <div class="search-results" id="search-results" hidden></div>
+        </div>
+        <div class="top-actions">
+          <a class="icon-circle" href="konfigurator.html" title="Konfigurator 360°" aria-label="Buka Konfigurator 360°">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/></svg>
+          </a>
+          <a class="icon-circle" href="simulator.html" title="Simulator Rakit" aria-label="Buka Simulator Rakit">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="7 5 19 12 7 19 7 5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <main class="container">
+        <section class="cozy-hero anim-in" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <h1 id="hero-title">Rangkai Ide, <em>Terangi Harimu</em></h1>
+            <p>
+              Rancang lampu tidur ukiran pipa PVC 3 inci dari meja kerjamu. Putar pratinjau 3D, pelajari komponen, cek standar K3, hingga hitung HPP sebelum produksi.
+            </p>
+            <div class="hero-actions">
+              <a class="btn" href="konfigurator.html">Jelajahi Konfigurator →</a>
+              <a class="btn ghost" href="simulator.html">Mulai Simulator Rakit</a>
+            </div>
+          </div>
+
+          <div class="hero-scene">
+            <div class="hero-canvas-wrap">
+              <canvas id="hero-lamp" aria-label="Simulasi ruangan 3D interaktif 360 derajat dengan lampu PVC"></canvas>
+            </div>
+            <div class="hero-carousel-bar">
+              <div class="hero-dots" role="tablist" aria-label="Pilih pola lampu">
+                <button class="hero-dot active" type="button" data-hero-idx="0" aria-label="Pola Bintang"></button>
+                <button class="hero-dot" type="button" data-hero-idx="1" aria-label="Pola Polkadot"></button>
+                <button class="hero-dot" type="button" data-hero-idx="2" aria-label="Pola Spiral"></button>
+                <button class="hero-dot" type="button" data-hero-idx="3" aria-label="Pola Gradasi"></button>
+              </div>
+              <span class="hero-pat-label" id="hero-pat-label">Pola Bintang</span>
+              <div class="hero-arrows">
+                <button class="hero-arrow" id="hero-prev" type="button" aria-label="Pola sebelumnya">←</button>
+                <button class="hero-arrow" id="hero-next" type="button" aria-label="Pola berikutnya">→</button>
+              </div>
+            </div>
+            <span class="hero-drag-hint">Seret 360° untuk putar ruangan • Scroll untuk zoom</span>
+          </div>
+        </section>
+
+        <div class="section-head anim-in anim-d1">
+          <div>
+            <div class="section-title-row">
+              <svg class="title-glyph" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6L12 2z"/></svg>
+              <h2>Kategori Ruang Kerja</h2>
+            </div>
+            <p class="muted">Pilih alat sesuai tahap pengerjaan lampu tidur pipa PVC Anda.</p>
+          </div>
+          <a class="btn btn-sm ghost" href="konfigurator.html">Lihat Semua →</a>
+        </div>
+
+        <div class="cat-strip">
+          <a class="cat-tile anim-in anim-d1" href="konfigurator.html">
+            <div class="cat-preview" aria-hidden="true">
+              <svg width="86" height="72" viewBox="0 0 86 72" fill="none">
+                <rect x="26" y="10" width="34" height="46" rx="4" fill="#35251d" stroke="#f6e7cc" stroke-width="2"/>
+                <circle cx="37" cy="24" r="3" fill="#ffd175"/><circle cx="49" cy="24" r="2.2" fill="#ffd175"/>
+                <circle cx="43" cy="34" r="3.5" fill="#ffd175"/><circle cx="36" cy="44" r="2.5" fill="#ffd175"/><circle cx="50" cy="44" r="3" fill="#ffd175"/>
+                <rect x="18" y="56" width="50" height="8" rx="3" fill="#8c6042"/>
+              </svg>
+            </div>
+            <div class="cat-plate"><h3>Konfigurator 360°</h3></div>
+          </a>
+
+          <a class="cat-tile anim-in anim-d2" href="komponen.html">
+            <div class="cat-preview" aria-hidden="true">
+              <svg width="86" height="72" viewBox="0 0 86 72" fill="none">
+                <rect x="28" y="6" width="30" height="20" rx="3" fill="#4b362a" stroke="#f6e7cc" stroke-width="2"/>
+                <rect x="37" y="31" width="12" height="18" rx="3" fill="#eea440"/>
+                <rect x="20" y="54" width="46" height="10" rx="3" fill="#8c6042" stroke="#ebd5b0" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <div class="cat-plate"><h3>Komponen 3D</h3></div>
+          </a>
+
+          <a class="cat-tile anim-in anim-d3" href="panduan.html">
+            <div class="cat-preview" aria-hidden="true">
+              <svg width="86" height="72" viewBox="0 0 86 72" fill="none">
+                <rect x="20" y="10" width="46" height="52" rx="6" fill="#3d2b22" stroke="#ebd5b0" stroke-width="2"/>
+                <rect x="32" y="6" width="22" height="8" rx="3" fill="#d16e4b"/>
+                <path d="M29 28l4 4 8-8M29 44l4 4 8-8" stroke="#7ba368" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M46 29h12M46 45h12" stroke="#f6e7cc" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="cat-plate"><h3>Panduan K3</h3></div>
+          </a>
+
+          <a class="cat-tile anim-in anim-d3" href="hpp.html">
+            <div class="cat-preview" aria-hidden="true">
+              <svg width="86" height="72" viewBox="0 0 86 72" fill="none">
+                <rect x="22" y="8" width="42" height="56" rx="6" fill="#4b362a" stroke="#ebd5b0" stroke-width="2"/>
+                <rect x="29" y="15" width="28" height="11" rx="2" fill="#7ba368"/>
+                <rect x="29" y="32" width="7" height="7" rx="1.5" fill="#f6e7cc"/><rect x="39" y="32" width="7" height="7" rx="1.5" fill="#f6e7cc"/><rect x="49" y="32" width="8" height="7" rx="1.5" fill="#eea440"/>
+                <rect x="29" y="43" width="7" height="7" rx="1.5" fill="#f6e7cc"/><rect x="39" y="43" width="7" height="7" rx="1.5" fill="#f6e7cc"/><rect x="49" y="43" width="8" height="15" rx="1.5" fill="#d16e4b"/>
+                <rect x="29" y="52" width="17" height="6" rx="1.5" fill="#f6e7cc"/>
+              </svg>
+            </div>
+            <div class="cat-plate"><h3>Kalkulator HPP</h3></div>
+          </a>
+
+          <a class="cat-tile anim-in anim-d4" href="simulator.html">
+            <div class="cat-preview" aria-hidden="true">
+              <svg width="86" height="72" viewBox="0 0 86 72" fill="none">
+                <circle cx="43" cy="36" r="24" fill="#49693d" stroke="#f6e7cc" stroke-width="2"/>
+                <polygon points="37 25 56 36 37 47 37 25" fill="#ffd175"/>
+              </svg>
+            </div>
+            <div class="cat-plate"><h3>Simulator Rakit</h3></div>
+          </a>
+        </div>
+
+        <section class="home-bottom anim-in anim-d3" aria-label="Desain unggulan dan panduan">
+          <div>
+            <div class="section-head" style="margin-top: 0;">
+              <div class="section-title-row">
+                <svg class="title-glyph" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2l2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg>
+                <h2>Desain Pilihan</h2>
+              </div>
+              <a class="btn btn-sm ghost" href="konfigurator.html">Lihat Semua →</a>
+            </div>
+
+            <div class="preset-grid">
+              <div class="preset-card">
+                <div class="preset-art" aria-hidden="true">
+                  <svg width="56" height="62" viewBox="0 0 56 62" fill="none">
+                    <rect x="14" y="6" width="28" height="42" rx="4" fill="#18181b" stroke="#ebd5b0" stroke-width="1.5"/>
+                    <circle cx="24" cy="18" r="2.5" fill="#ffd175"/><circle cx="33" cy="26" r="3" fill="#ffd175"/><circle cx="23" cy="36" r="2.5" fill="#ffd175"/>
+                    <rect x="8" y="48" width="40" height="8" rx="3" fill="#8c6042"/>
+                  </svg>
+                </div>
+                <div class="preset-meta">
+                  <h3>Bintang Malam</h3>
+                  <div class="preset-foot">
+                    <span class="preset-price">Rp106.000</span>
+                    <a class="preset-go" href="konfigurator.html" data-preset-pattern="bintang" data-preset-color="#18181b" aria-label="Buka desain Bintang Malam di Konfigurator">→</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="preset-card">
+                <div class="preset-art" aria-hidden="true">
+                  <svg width="56" height="62" viewBox="0 0 56 62" fill="none">
+                    <rect x="14" y="6" width="28" height="42" rx="4" fill="#1e3a8a" stroke="#ebd5b0" stroke-width="1.5"/>
+                    <circle cx="22" cy="16" r="2.2" fill="#ffd175"/><circle cx="34" cy="16" r="2.2" fill="#ffd175"/>
+                    <circle cx="28" cy="27" r="2.2" fill="#ffd175"/><circle cx="22" cy="38" r="2.2" fill="#ffd175"/><circle cx="34" cy="38" r="2.2" fill="#ffd175"/>
+                    <rect x="8" y="48" width="40" height="8" rx="3" fill="#8c6042"/>
+                  </svg>
+                </div>
+                <div class="preset-meta">
+                  <h3>Polkadot Navy</h3>
+                  <div class="preset-foot">
+                    <span class="preset-price">Rp106.000</span>
+                    <a class="preset-go" href="konfigurator.html" data-preset-pattern="polkadot" data-preset-color="#1e3a8a" aria-label="Buka desain Polkadot Navy di Konfigurator">→</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="preset-card">
+                <div class="preset-art" aria-hidden="true">
+                  <svg width="56" height="62" viewBox="0 0 56 62" fill="none">
+                    <rect x="14" y="6" width="28" height="42" rx="4" fill="#d97706" stroke="#f6e7cc" stroke-width="1.5"/>
+                    <circle cx="21" cy="14" r="2" fill="#fff4df"/><circle cx="27" cy="22" r="2.2" fill="#fff4df"/><circle cx="34" cy="30" r="2.2" fill="#fff4df"/><circle cx="26" cy="39" r="2" fill="#fff4df"/>
+                    <rect x="8" y="48" width="40" height="8" rx="3" fill="#8c6042"/>
+                  </svg>
+                </div>
+                <div class="preset-meta">
+                  <h3>Spiral Emas</h3>
+                  <div class="preset-foot">
+                    <span class="preset-price">Rp106.000</span>
+                    <a class="preset-go" href="konfigurator.html" data-preset-pattern="spiral" data-preset-color="#d97706" aria-label="Buka desain Spiral Emas di Konfigurator">→</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="preset-card">
+                <div class="preset-art" aria-hidden="true">
+                  <svg width="56" height="62" viewBox="0 0 56 62" fill="none">
+                    <rect x="14" y="6" width="28" height="42" rx="4" fill="#a7f3d0" stroke="#49693d" stroke-width="1.5"/>
+                    <circle cx="28" cy="14" r="1.5" fill="#2b1e18"/><circle cx="28" cy="24" r="2.4" fill="#2b1e18"/><circle cx="28" cy="36" r="3.4" fill="#2b1e18"/>
+                    <rect x="8" y="48" width="40" height="8" rx="3" fill="#8c6042"/>
+                  </svg>
+                </div>
+                <div class="preset-meta">
+                  <h3>Gradasi Mint</h3>
+                  <div class="preset-foot">
+                    <span class="preset-price">Rp106.000</span>
+                    <a class="preset-go" href="konfigurator.html" data-preset-pattern="gradasi" data-preset-color="#a7f3d0" aria-label="Buka desain Gradasi Mint di Konfigurator">→</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="section-head" style="margin-top: 0;">
+              <div class="section-title-row">
+                <svg class="title-glyph" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h5v18H6a2 2 0 0 1-2-2V5zm9-2h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5V3z"/></svg>
+                <h2>Panduan &amp; Simulasi</h2>
+              </div>
+              <a class="btn btn-sm ghost" href="panduan.html">Lihat Semua →</a>
+            </div>
+
+            <div class="tutorial-card">
+              <div class="tutorial-thumb">
+                <span class="tutorial-tag">7 Tahap</span>
+                <a class="tutorial-play" href="simulator.html" aria-label="Jalankan Simulator 7 Tahap">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg>
+                </a>
+                <span class="muted" style="font-size:11.5px;">Pipa → Bor → Cat → Rakit</span>
+              </div>
+              <div class="tutorial-info">
+                <div>
+                  <h3>Praktik Rakit Lampu dari Pipa Kosong</h3>
+                  <p style="margin-top: 6px;">Atur sendiri ukuran lubang bor 2–15 mm, cat permukaan pipa, pasang LED 5V, dan simpan proyekmu.</p>
+                </div>
+                <a class="tutorial-btn" href="simulator.html">Mulai Sekarang →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>CIMENG PVC, Workshop Kerajinan Lampu Tidur Pipa Paralon</span>
+        <span>Semua fitur berjalan lokal di browser Anda</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/patterns.js?v=3"></script>
+  <script src="js/room3d.js?v=3"></script>
+  <script src="js/shared.js?v=3"></script>
+</body>
+</html>
